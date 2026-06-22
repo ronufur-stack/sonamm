@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sonam ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+overflow:hidden;
+height:100vh;
+background:linear-gradient(-45deg,#ff4d6d,#ff85a2,#9d4edd,#5a189a,#ffd166);
+background-size:400% 400%;
+animation:bgMove 15s ease infinite;
+color:white;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.screen{
+position:absolute;
+width:100%;
+height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:20px;
+opacity:0;
+pointer-events:none;
+transition:1s;
+}
+
+.screen.active{
+opacity:1;
+pointer-events:auto;
+}
+
+.glass{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,0.2);
+box-shadow:0 8px 32px rgba(0,0,0,0.25);
+border-radius:25px;
+padding:40px;
+max-width:800px;
+text-align:center;
+animation:fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.title{
+font-family:’Great Vibes’,cursive;
+font-size:4rem;
+text-align:center;
+color:white;
+font-weight:700;
+text-shadow:none;
+animation:none;
+}
+
+@keyframes glow{
+from{filter:drop-shadow(0 0 10px #fff);}
+to{filter:drop-shadow(0 0 30px gold);}
+}
+
+.btn{
+margin-top:30px;
+padding:16px 40px;
+border:none;
+border-radius:50px;
+font-size:1rem;
+cursor:pointer;
+color:white;
+background:linear-gradient(45deg,#ff4d6d,#c9184a);
+box-shadow:0 0 25px rgba(255,255,255,.5);
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px) scale(1.05);
+box-shadow:0 0 40px gold;
+}
+
+.progress{
+position:fixed;
+top:20px;
+left:50%;
+transform:translateX(-50%);
+padding:10px 25px;
+border-radius:30px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+z-index:999;
+}
+
+.music-btn{
+position:fixed;
+top:20px;
+right:20px;
+width:60px;
+height:60px;
+border:none;
+border-radius:50%;
+font-size:24px;
+cursor:pointer;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+color:white;
+z-index:1000;
+}
+
+.cake{
+font-size:150px;
+animation:bounce 2s infinite;
+filter:drop-shadow(0 0 30px gold);
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+}
+
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+overflow:hidden;
+pointer-events:none;
+}
+
+.heart{
+position:absolute;
+color:#ffb3c6;
+animation:floatHeart linear infinite;
+}
+
+@keyframes floatHeart{
+0%{
+transform:translateY(110vh) scale(.5);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-120px) scale(1.4);
+opacity:0;
+}
+}
+
+.big-heart{
+font-size:120px;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.15);}
+100%{transform:scale(1);}
+}
+
+.typewriter{
+font-size:1.4rem;
+max-width:800px;
+white-space:pre-wrap;
+}
+
+.cursor{
+display:inline-block;
+animation:blink .8s infinite;
+}
+
+@keyframes blink{
+50%{opacity:0;}
+}
+
+.final-title{
+font-size:5rem;
+font-family:’Great Vibes’,cursive;
+color:white;
+font-weight:700;
+text-shadow:none;
+animation:none;
+margin-top:20px;
+}
+
+.sparkle{
+position:absolute;
+width:4px;
+height:4px;
+background:white;
+border-radius:50%;
+animation:spark 3s infinite;
+}
+
+@keyframes spark{
+0%{
+opacity:0;
+transform:scale(0);
+}
+50%{
+opacity:1;
+transform:scale(2);
+}
+100%{
+opacity:0;
+transform:scale(0);
+}
+}
+
+.confetti{
+position:absolute;
+width:10px;
+height:10px;
+animation:confettiFall linear forwards;
+}
+
+@keyframes confettiFall{
+to{
+transform:translateY(120vh) rotate(720deg);
+opacity:0;
+}
+}
+
+.firework{
+position:absolute;
+font-size:20px;
+animation:explode 1.2s forwards;
+}
+
+@keyframes explode{
+0%{
+transform:scale(0);
+opacity:1;
+}
+100%{
+transform:scale(4);
+opacity:0;
+}
+}
+
+@media(max-width:768px){
+.title{
+font-size:2.5rem;
+}
+.glass{
+padding:25px;
+}
+.cake{
+font-size:100px;
+}
+.final-title{
+font-size:3rem;
+}
+}
+
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<div class="progress" id="progress">Landing</div>
+
+<audio id="music" loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_3f6b4b38f5.mp3?filename=romantic-piano-116199.mp3">
+</audio>
+
+<!-- LANDING -->
+
+<div class="screen active" id="landing">
+
+<div class="cake">🎂</div>
+
+<h1 class="title">
+💖 HAPPY BiRTHDAY SONAM DHiWAR 💖
+</h1>
+
+<button class="btn" onclick="showPage(1)">
+Start Journey ✨
+</button>
+
+</div>
+
+<!-- PAGE 1 -->
+
+<div class="screen" id="page1">
+
+<div class="glass">
+
+<h2 style="font-size:2.2rem;margin-bottom:20px;">
+Happy Birthday Sonam ❤️
+</h2>
+
+<p style="font-size:1.2rem;line-height:2;">
+wishing you a day full of happiness,
+a year full of blessings and a lifetime full of dreams come true
+</p>
+
+<button class="btn" onclick="showPage(2)">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="screen" id="page2">
+
+<div class="glass">
+
+<div class="big-heart">❤️</div>
+
+<div class="typewriter">
+<span id="typing"></span>
+<span class="cursor">|</span>
+</div>
+
+<button class="btn" onclick="showPage(3)">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="screen" id="page3">
+
+<div class="glass">
+
+<div class="big-heart">❤️</div>
+
+<h2 style="font-size:2rem;line-height:2;">
+and now i’m leaving i’ll never come back into your life
+<br><br>
+🎂 Happy Birthday 🎂
+</h2>
+
+<h1 class="final-title">
+GOODBYE❤️
+</h1>
+
+</div>
+
+</div>
+
+<script>
+
+const screens=document.querySelectorAll('.screen');
+
+function showPage(page){
+
+screens.forEach(s=>s.classList.remove('active'));
+
+if(page===1){
+document.getElementById('page1').classList.add('active');
+document.getElementById('progress').innerText='Page 1';
+}
+
+if(page===2){
+document.getElementById('page2').classList.add('active');
+document.getElementById('progress').innerText='Page 2';
+typeWriter();
+}
+
+if(page===3){
+document.getElementById('page3').classList.add('active');
+document.getElementById('progress').innerText='Page 3';
+launchConfetti();
+launchFireworks();
+heartRain();
+}
+
+}
+
+function toggleMusic(){
+const music=document.getElementById('music');
+
+if(music.paused){
+music.play();
+}
+else{
+music.pause();
+}
+}
+
+function createHeart(){
+
+const heart=document.createElement('div');
+heart.classList.add('heart');
+heart.innerHTML='❤';
+
+heart.style.left=Math.random()*100+'vw';
+heart.style.fontSize=(10+Math.random()*30)+'px';
+heart.style.animationDuration=(5+Math.random()*8)+'s';
+
+document.getElementById('hearts').appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},12000);
+
+}
+
+setInterval(createHeart,250);
+
+const text="i hope you find the life partner you love and i hope tum humesha khush raho or saath raho";
+
+let index=0;
+
+function typeWriter(){
+
+document.getElementById('typing').innerHTML='';
+index=0;
+
+let interval=setInterval(()=>{
+
+if(index<text.length){
+
+document.getElementById('typing').innerHTML+=text.charAt(index);
+
+index++;
+
+}else{
+
+clearInterval(interval);
+
+}
+
+},60);
+
+}
+
+function launchConfetti(){
+
+for(let i=0;i<200;i++){
+
+let conf=document.createElement('div');
+conf.className='confetti';
+
+conf.style.left=Math.random()*100+'vw';
+conf.style.top='-20px';
+
+conf.style.background=
+`hsl(${Math.random()*360},100%,60%)`;
+
+conf.style.animationDuration=
+(3+Math.random()*3)+'s';
+
+document.body.appendChild(conf);
+
+setTimeout(()=>{
+conf.remove();
+},7000);
+
+}
+
+}
+
+function launchFireworks(){
+
+for(let i=0;i<40;i++){
+
+setTimeout(()=>{
+
+let fire=document.createElement('div');
+
+fire.className='firework';
+fire.innerHTML='✨';
+
+fire.style.left=Math.random()*100+'vw';
+fire.style.top=Math.random()*70+'vh';
+
+document.body.appendChild(fire);
+
+setTimeout(()=>{
+fire.remove();
+},1200);
+
+},i*120);
+
+}
+
+}
+
+function heartRain(){
+
+for(let i=0;i<120;i++){
+
+setTimeout(()=>{
+
+let heart=document.createElement('div');
+
+heart.innerHTML='💖';
+heart.style.position='absolute';
+heart.style.left=Math.random()*100+'vw';
+heart.style.top='-50px';
+heart.style.fontSize=(20+Math.random()*30)+'px';
+heart.style.animation='confettiFall 5s linear forwards';
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000);
+
+},i*100);
+
+}
+
+}
+
+for(let i=0;i<50;i++){
+
+let spark=document.createElement('div');
+
+spark.className='sparkle';
+
+spark.style.left=Math.random()*100+'vw';
+spark.style.top=Math.random()*100+'vh';
+spark.style.animationDelay=Math.random()*3+'s';
+
+document.body.appendChild(spark);
+
+}
+
+</script>
+
+</body>
+</html>
